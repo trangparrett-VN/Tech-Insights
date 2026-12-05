@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Makes page responsive on phones and tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title shown on browser tab -->
+    <title>Tech Insights - Contact Us</title>
+  </head>
+
+  <body>
+
+    <!-- Header Section -->
+    <header>
+
+      <!-- Main Website Heading -->
+      <h1>Tech Insights</h1>
+
+      <!-- Company Logo -->
+      <img src="images/TechInsightsLogo.jpg" alt="Tech Insights company logo" width="300">
+
+      <!-- Website Tagline -->
+      <p>Your Source for Technology News and Reviews</p>
+
+      <!-- Navigation Menu -->
+      <nav>
+        <a href="index.html">Home</a> |
+        <a href="comparison.html">Product Comparison</a> |
+        <a href="contact.html">Contact Us</a>
+      </nav>
+
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+
+      <!-- Contact Page Heading -->
+      <h2>Contact Us</h2>
+
+      <!-- Contact Form -->
+      <form action="mailto:info@techinsights.com" method="post" enctype="text/plain">
+
+        <!-- Personal Information Section -->
+        <fieldset>
+
+          <legend>Your Information</legend>
+
+          <label for="fullname">Full Name:</label><br>
+          <input type="text" id="fullname" name="fullname" required><br><br>
+
+          <label for="email">Email Address:</label><br>
+          <input type="email" id="email" name="email" required><br><br>
+
+          <label for="phone">Phone Number:</label><br>
+          <input type="tel" id="phone" name="phone" placeholder="123-456-7890">
+
+        </fieldset>
+
+        <br>
+
+        <!-- Inquiry Section -->
+        <fieldset>
+
+          <legend>Your Inquiry</legend>
+
+          <label for="subject">Subject:</label><br>
+
+          <select id="subject" name="subject" required>
+
+            <option value="">Select a Topic</option>
+
+            <option value="general">
+              General Question
+            </option>
+
+            <option value="support">
+              Technical Support
+            </option>
+
+            <option value="review">
+              Product Review Request
+            </option>
+
+            <option value="partnership">
+              Partnership Opportunity
+            </option>
+
+          </select>
+
+          <br><br>
+
+          <label for="message">Message:</label><br>
+
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Communication Preferences Section -->
+        <fieldset>
+
+          <legend>Communication Preferences</legend>
+
+          <input type="checkbox" id="newsletter" name="newsletter">
+
+          <label for="newsletter">
+            Subscribe to our newsletter
+          </label>
+
+          <br><br>
+
+          <input type="checkbox" id="terms" name="terms" required>
+
+          <label for="terms"> I agree to the Terms and Conditions </label>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Submit Button -->
+        <button type="submit"> Send Message </button>
+
+      </form>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+
+      <!-- Copyright Information -->
+      <p>&copy; 2024 Tech Insights. All rights reserved.</p>
+
+      <!-- Social Media Links -->
+      <p>
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a> |
+
+        <a href="https://x.com" target="_blank" rel="noopener noreferrer">X</a> |
+
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </p>
+
+      <!-- Email Contact Link -->
+      <p>
+        <a href="mailto:info@techinsights.com">
+          info@techinsights.com
+        </a>
+      </p>
+
+    </footer>
+
+  </body>
+
+</html>
